@@ -4,7 +4,7 @@
      xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
 <title>光子海</title>
-<link>https://doonly1.github.io/</link>
+<link>https://pages.photonsea.cn/</link>
 <description>基于 Trilium Notes 的极简阅读站点</description>
 <generator>Trilium Notes · Wenxin Share Theme</generator>
 <language>zh-CN</language>
@@ -13,10 +13,10 @@
 <atom:link href="https://photonsea.cn/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>量子之上，没有实体</title>
-<link>https://doonly1.github.io/DojI1sJCX042</link>
+<link>https://pages.photonsea.cn/DojI1sJCX042</link>
 <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/DojI1sJCX042</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/DojI1sJCX042</guid>
 <category>量子</category>
 <category>系统</category>
 <description>宏观没有第二种实体，规律却自主；等宏观变量自己保住相干，连「量子之上」这个位置都站不住了。</description>
@@ -26,10 +26,10 @@
 </item>
 <item>
 <title>Wenxin Theme 介绍</title>
-<link>https://doonly1.github.io/YVqa1usrrVSg</link>
+<link>https://pages.photonsea.cn/YVqa1usrrVSg</link>
 <pubDate>Thu, 30 Jul 2026 10:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/YVqa1usrrVSg</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/YVqa1usrrVSg</guid>
 <description>将 Hugo 主题文心改造为 Trilium Notes 的独立 Share 主题模板</description>
 
 <content:encoded><![CDATA[<p>Wenxin Theme 是一个专为 <a href="https://github.com/zadam/trilium">Trilium Notes</a> 设计的独立 Share 主题模板，由 Hugo 主题「<a href="https://github.com/zopiya/wenxin">文心 (Wenxin)</a>」移植而来，追求极简阅读体验：中文优先排版、自动暗色模式、自托管字体、PJAX 无刷新导航。</p><h2>主要特性</h2><ul><li data-list-item-id="e068efa04ea391601babafd9989996a56"><strong>极简阅读排版</strong> — 中文优先，衬线正文 + 无衬线标题，行宽克制</li><li data-list-item-id="ecadbc4aa16f3b8ac64f6afed78b07c5c"><strong>自动暗色模式</strong> — 跟随系统 <code spellcheck="false">prefers-color-scheme</code>，无需手动切换</li><li data-list-item-id="e656033b1e598eb70e1180c9c89918710"><strong>自托管字体</strong> — Lora / EB Garamond / JetBrains Mono，全部本地加载，无外部请求</li><li data-list-item-id="e3bafb36040df69096ae63d3d1982bff4"><strong>PJAX 无刷新导航</strong> — 页面切换不闪烁，带进度条与过渡动画</li><li data-list-item-id="e63628bcab5b3910e0a0a42b4774992c8"><strong>Lenis 平滑滚动</strong> — 桌面端丝滑滚动，触摸设备自动跳过</li><li data-list-item-id="eb499e370ff6aed62f40c4815b3de2afd"><strong>文章大纲</strong> — 右侧目录树 + 滚动高亮 + 移动端抽屉</li><li data-list-item-id="e013b6a8ff3a404c74fc7e5be16ddd572"><strong>代码高亮</strong> — Prism.js，自动跟随暗色模式</li><li data-list-item-id="e7e13cbe62d7558a2ed3f2afad65d0c9d"><strong>数学公式</strong> — KaTeX 支持（按需加载）</li><li data-list-item-id="e8288e5ac72739aafc69365e2836bea55"><strong>评论系统</strong> — Twikoo 支持（可选）</li><li data-list-item-id="efce52893dc166ad25eb44d1dd646940f"><strong>移动端适配</strong> — 单列布局，侧栏退化为顶部导航</li><li data-list-item-id="ed493dfaf69e4351c85469b50a419aa8c"><strong>无障碍</strong> — 减少动效 / 高对比度适配（WCAG）</li></ul><h2>技术栈</h2><ul><li data-list-item-id="ed2ca27e1f68773f1c0a4b073466d551f"><strong>模板引擎</strong> — EJS（Trilium shareTemplate）</li><li data-list-item-id="e2178f56892a9bb54c906cab65dbe19e6"><strong>样式系统</strong> — CSS 自定义属性（设计令牌）+ 20 个模块化样式文件</li><li data-list-item-id="e7f1790820481fbf0f390180c0f38a8c3"><strong>图标</strong> — Phosphor Icons（内联 SVG）</li><li data-list-item-id="eddc6261e07cf45eb0926c252a95f1ccb"><strong>平滑滚动</strong> — Lenis</li><li data-list-item-id="eb9eef102323757c7f08fdede4c3e64e4"><strong>代码高亮</strong> — Prism.js</li><li data-list-item-id="e3938078677bee2d69564d90aef23bf5c"><strong>数学公式</strong> — KaTeX（CDN）</li></ul><h2>快速开始</h2><ol><li data-list-item-id="ee00aebe0b1dce7510ae9cce596a1ab31">在 Trilium 中创建根笔记（如 <code spellcheck="false">Wenxin Notes</code>），添加 <code spellcheck="false">#share</code>、<code spellcheck="false">#shareRoot</code> 标签</li><li data-list-item-id="e9d4b7e276c025c2526f1cb3bcc2c200b">上传 <code spellcheck="false">Wenxin-Theme.ejs</code> 为模板笔记（mime: <code spellcheck="false">application/x-ejs</code>），CSS/JS/字体上传为对应笔记</li><li data-list-item-id="e1881cfc56464492a476aa08e08585826">根笔记设置 <code spellcheck="false">~shareTemplate</code> relation 指向模板，<code spellcheck="false">~shareCss</code> / <code spellcheck="false">~shareJs</code> 按顺序关联资源</li><li data-list-item-id="efcf87f8c6d9ae18c35e3bb27e37f4c00">文章笔记打上 <code spellcheck="false">#date</code> 标签（支持 <code spellcheck="false">#tag</code>、<code spellcheck="false">#author</code>、<code spellcheck="false">#summary</code> 等）</li><li data-list-item-id="e39383382b5d0e8fc67c11ac51d568e05">完成！访问 <code spellcheck="false">https://你的域名/share/根笔记ID</code> 即可</li></ol><h2>相关链接</h2><ul><li data-list-item-id="e4e5365ee0bbce50902c744e58bb5b80f"><a href="https://github.com/doonly1/Wenxin-theme">Wenxin-Theme 源码仓库</a> — 本项目 GitHub 仓库</li><li data-list-item-id="eb9f331d19997128de6cb5a38aaa98235"><a href="https://github.com/zopiya/wenxin">文心 (Wenxin) 原版主题</a> — Hugo 原始主题</li><li data-list-item-id="eb40e03e0ee836d76d81e2e2573e484eb"><a href="https://github.com/zadam/trilium">Trilium Notes</a> — 笔记应用本体</li><li data-list-item-id="e4238fcd6271cd19da319cc3bc29af529"><a href="https://phosphoricons.com/">Phosphor Icons</a> — 图标库</li><li data-list-item-id="ee85ed3bb072692db8f2871291074f6c7"><a href="https://prismjs.com/">Prism.js</a> — 代码高亮</li><li data-list-item-id="ec6d4206f3b8595b3bac79a40b884e184"><a href="https://katex.org/">KaTeX</a> — 数学公式</li><li data-list-item-id="e071ae73f16c506eeed4e40da26e05236"><a href="https://twikoo.js.org/">Twikoo</a> — 评论系统</li></ul>]]></content:encoded>
@@ -37,10 +37,10 @@
 </item>
 <item>
 <title>万有引斥力</title>
-<link>https://doonly1.github.io/4v4FwrgdkSg4</link>
+<link>https://pages.photonsea.cn/4v4FwrgdkSg4</link>
 <pubDate>Mon, 13 Jul 2026 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/4v4FwrgdkSg4</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/4v4FwrgdkSg4</guid>
 <category>引力</category>
 <category>相对运动</category>
 <description>站在磁体角度发问：为什么我既要吸引你、又要排斥你？从分子、核子到星系，近斥远吸的同一条曲线，撑住了原子、身体与宇宙。</description>
@@ -50,10 +50,10 @@
 </item>
 <item>
 <title>磁场的量子本质</title>
-<link>https://doonly1.github.io/UycwZP7x0TDR</link>
+<link>https://pages.photonsea.cn/UycwZP7x0TDR</link>
 <pubDate>Tue, 07 Jul 2026 00:00:00 +0800</pubDate>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/UycwZP7x0TDR</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/UycwZP7x0TDR</guid>
 <category>量子</category>
 <category>电磁</category>
 <description>用 QED 解释磁场、同性相斥、高频感应熔炼、光电效应等十个具体问题。</description>
@@ -63,10 +63,10 @@
 </item>
 <item>
 <title>水的浮力微观解释</title>
-<link>https://doonly1.github.io/A1pYNx3TVt3E</link>
+<link>https://pages.photonsea.cn/A1pYNx3TVt3E</link>
 <pubDate>Sat, 24 Jan 2026 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/A1pYNx3TVt3E</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/A1pYNx3TVt3E</guid>
 <category>量子</category>
 <description>浮力的微观本质：水分子对物体表面碰撞的不对称性，源于重力造成的压力梯度。</description>
 
@@ -75,10 +75,10 @@
 </item>
 <item>
 <title>狭义相对论有哪些不完美的地方</title>
-<link>https://doonly1.github.io/k1mB0haAFLzp</link>
+<link>https://pages.photonsea.cn/k1mB0haAFLzp</link>
 <pubDate>Thu, 04 Dec 2025 00:00:00 +0800</pubDate>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/k1mB0haAFLzp</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/k1mB0haAFLzp</guid>
 <category>相对运动</category>
 <description>从理论自洽性、惯性系循环定义、无法纳入引力到实验边界，梳理狭义相对论面临的六类质疑。</description>
 
@@ -87,10 +87,10 @@
 </item>
 <item>
 <title>宏观世界会反作用于量子世界吗？</title>
-<link>https://doonly1.github.io/dEXIwU4pgQml</link>
+<link>https://pages.photonsea.cn/dEXIwU4pgQml</link>
 <pubDate>Tue, 28 Oct 2025 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/dEXIwU4pgQml</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/dEXIwU4pgQml</guid>
 <category>量子</category>
 <category>宏观</category>
 <description>宏观涌现不改变底层规律，但通过「环境调控」与「集体约束」改变微观粒子的行为表现。</description>
@@ -100,10 +100,10 @@
 </item>
 <item>
 <title>量子公约</title>
-<link>https://doonly1.github.io/P3qpgebWTAXO</link>
+<link>https://pages.photonsea.cn/P3qpgebWTAXO</link>
 <pubDate>Tue, 28 Oct 2025 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/P3qpgebWTAXO</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/P3qpgebWTAXO</guid>
 <category>量子</category>
 <category>系统</category>
 <category>生态</category>
@@ -195,10 +195,10 @@
 </item>
 <item>
 <title>相对性计算</title>
-<link>https://doonly1.github.io/gwZfEOkYaKd7</link>
+<link>https://pages.photonsea.cn/gwZfEOkYaKd7</link>
 <pubDate>Mon, 23 Jun 2025 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/gwZfEOkYaKd7</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/gwZfEOkYaKd7</guid>
 <category>相对运动</category>
 <description>一道具体的相对论习题：0.8c 运动下双向钟慢、双向互测，以及两人同时「击杀」对方会看到什么。</description>
 
@@ -207,10 +207,10 @@
 </item>
 <item>
 <title>何为美</title>
-<link>https://doonly1.github.io/R1KSaCmisrPA</link>
+<link>https://pages.photonsea.cn/R1KSaCmisrPA</link>
 <pubDate>Thu, 09 May 2024 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/R1KSaCmisrPA</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/R1KSaCmisrPA</guid>
 <category>系统</category>
 <category>生态</category>
 <description>美即「低熵与易得」：干净、温暖、透亮、平整、对称、圆润、宁静……</description>
@@ -220,10 +220,10 @@
 </item>
 <item>
 <title>量子动因</title>
-<link>https://doonly1.github.io/8ARePrJFYiHr</link>
+<link>https://pages.photonsea.cn/8ARePrJFYiHr</link>
 <pubDate>Thu, 18 Apr 2024 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/8ARePrJFYiHr</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/8ARePrJFYiHr</guid>
 <category>量子</category>
 <description>短章：动为存，逝相伴；全能量，皆动量。</description>
 
@@ -232,10 +232,10 @@
 </item>
 <item>
 <title>食物链顶端的景象</title>
-<link>https://doonly1.github.io/4KSrFXPQjRmQ</link>
+<link>https://pages.photonsea.cn/4KSrFXPQjRmQ</link>
 <pubDate>Sun, 14 Apr 2024 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/4KSrFXPQjRmQ</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/4KSrFXPQjRmQ</guid>
 <category>群体</category>
 <category>生态</category>
 <description>有人热情洋溢，有人化为白骨。历史的每一天都真实地发生，也正在发生。</description>
@@ -245,10 +245,10 @@
 </item>
 <item>
 <title>重力是无法感受的</title>
-<link>https://doonly1.github.io/z5C9nOL5UXhA</link>
+<link>https://pages.photonsea.cn/z5C9nOL5UXhA</link>
 <pubDate>Wed, 27 Sep 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/z5C9nOL5UXhA</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/z5C9nOL5UXhA</guid>
 <category>引力</category>
 <description>我们感受到的其实是重力与支持力对压力感受器的挤压；失重是「失支」，不是失去重力。</description>
 
@@ -257,10 +257,10 @@
 </item>
 <item>
 <title>相对运动如何发生?</title>
-<link>https://doonly1.github.io/RK5GquecFt6P</link>
+<link>https://pages.photonsea.cn/RK5GquecFt6P</link>
 <pubDate>Thu, 14 Sep 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/RK5GquecFt6P</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/RK5GquecFt6P</guid>
 <category>相对运动</category>
 <description>相对运动的动因是能量经由光子动量转移；由此追问能否超光速，以及时间是否真的变慢。</description>
 
@@ -269,10 +269,10 @@
 </item>
 <item>
 <title>电能与热能，都是电子的动能</title>
-<link>https://doonly1.github.io/6QQROrBRNNgx</link>
+<link>https://pages.photonsea.cn/6QQROrBRNNgx</link>
 <pubDate>Tue, 12 Sep 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/6QQROrBRNNgx</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/6QQROrBRNNgx</guid>
 <category>量子</category>
 <category>电磁</category>
 <description>以电子与光子、原子核的相互作用，统一解释电能、热能与宏观运动。</description>
@@ -282,10 +282,10 @@
 </item>
 <item>
 <title>假如我是一个原子</title>
-<link>https://doonly1.github.io/lKUkYko8gLMx</link>
+<link>https://pages.photonsea.cn/lKUkYko8gLMx</link>
 <pubDate>Wed, 06 Sep 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/lKUkYko8gLMx</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/lKUkYko8gLMx</guid>
 <category>量子</category>
 <category>引力</category>
 <category>相对运动</category>
@@ -296,10 +296,10 @@
 </item>
 <item>
 <title>意识的五大模块</title>
-<link>https://doonly1.github.io/TEHAG7nIUKDA</link>
+<link>https://pages.photonsea.cn/TEHAG7nIUKDA</link>
 <pubDate>Mon, 17 Jul 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/TEHAG7nIUKDA</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/TEHAG7nIUKDA</guid>
 <category>系统</category>
 <category>生态</category>
 <description>把意识拆成五大模块：当前环境、体内感知、长期抉择、历史记忆、自我监督。</description>
@@ -309,10 +309,10 @@
 </item>
 <item>
 <title>如何提高电磁能利用率?</title>
-<link>https://doonly1.github.io/v7EfP2vqD9Yy</link>
+<link>https://pages.photonsea.cn/v7EfP2vqD9Yy</link>
 <pubDate>Thu, 08 Jun 2023 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/v7EfP2vqD9Yy</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/v7EfP2vqD9Yy</guid>
 <category>电磁</category>
 <description>生物进化始终只利用电磁能，且光合作用效率极低——这是否意味着叶绿素的催化作用还有余地？</description>
 
@@ -321,10 +321,10 @@
 </item>
 <item>
 <title>魔法世界</title>
-<link>https://doonly1.github.io/bMTyHSAuY8O7</link>
+<link>https://pages.photonsea.cn/bMTyHSAuY8O7</link>
 <pubDate>Thu, 01 Dec 2022 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/bMTyHSAuY8O7</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/bMTyHSAuY8O7</guid>
 <category>生态</category>
 <category>系统</category>
 <description>以「魔法」喻能量流转：太阳是源头，万物是形状，而你是它看见自己的眼睛。</description>
@@ -334,10 +334,10 @@
 </item>
 <item>
 <title>个体在群体中的特征</title>
-<link>https://doonly1.github.io/lkikZMWiAzJP</link>
+<link>https://pages.photonsea.cn/lkikZMWiAzJP</link>
 <pubDate>Sat, 17 Sep 2022 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/lkikZMWiAzJP</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/lkikZMWiAzJP</guid>
 <category>个体</category>
 <category>生态</category>
 <description>从无攻击性、给予性、共识、信仰到自我保护，拆解个体在群体中的生存策略。</description>
@@ -347,10 +347,10 @@
 </item>
 <item>
 <title>概率与必然</title>
-<link>https://doonly1.github.io/XyE23VT5xS18</link>
+<link>https://pages.photonsea.cn/XyE23VT5xS18</link>
 <pubDate>Wed, 14 Sep 2022 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/XyE23VT5xS18</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/XyE23VT5xS18</guid>
 <category>系统</category>
 <category>生态</category>
 <description>假设一切都是必然的，那么「发现必然论是错的」也是必然的——这不可能。</description>
@@ -360,10 +360,10 @@
 </item>
 <item>
 <title>澹澹水波光</title>
-<link>https://doonly1.github.io/sTyaOXYpUZx0</link>
+<link>https://pages.photonsea.cn/sTyaOXYpUZx0</link>
 <pubDate>Fri, 20 Mar 2020 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/sTyaOXYpUZx0</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/sTyaOXYpUZx0</guid>
 <category>随感</category>
 <description>五言短诗：水光古城、歌舞行人，独归路上何角我所得。</description>
 
@@ -372,10 +372,10 @@
 </item>
 <item>
 <title>古文常识汇总</title>
-<link>https://doonly1.github.io/EW264PLmDdm3</link>
+<link>https://pages.photonsea.cn/EW264PLmDdm3</link>
 <pubDate>Wed, 01 Jan 2020 00:00:00 +0800</pubDate>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/EW264PLmDdm3</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/EW264PLmDdm3</guid>
 <category>历史</category>
 <description>一、人的称谓 直称姓名大致有三种情况： 1.自称姓名或名。如“五步之内，相如请得以颈血溅大王矣”，“庐陵文天祥自序其诗”。 2.用于介绍或作传。如“遂与鲁肃俱诣孙权”，“柳敬亭者，扬之泰州人”。 3.称所厌恶、所轻视的人。如“不幸吕师孟构恶…</description>
 
@@ -384,10 +384,10 @@
 </item>
 <item>
 <title>苍蝇</title>
-<link>https://doonly1.github.io/jcfVRQ52bwRS</link>
+<link>https://pages.photonsea.cn/jcfVRQ52bwRS</link>
 <pubDate>Mon, 08 Jul 2019 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/jcfVRQ52bwRS</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/jcfVRQ52bwRS</guid>
 <category>随感</category>
 <description>四行短诗：苍蝇绕着灵魂，茶水洒落衣褶，青天扯着白日现。</description>
 
@@ -396,10 +396,10 @@
 </item>
 <item>
 <title>古代文人</title>
-<link>https://doonly1.github.io/aXQM54N4U5kn</link>
+<link>https://pages.photonsea.cn/aXQM54N4U5kn</link>
 <pubDate>Wed, 05 Jun 2019 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/aXQM54N4U5kn</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/aXQM54N4U5kn</guid>
 <category>历史</category>
 <description>从屈原到王国维，辑录先秦至清末八十三位文人的生平、字号、代表作品与名句。</description>
 
@@ -408,10 +408,10 @@
 </item>
 <item>
 <title>朝代更替</title>
-<link>https://doonly1.github.io/hHe5MAtvJUOb</link>
+<link>https://pages.photonsea.cn/hHe5MAtvJUOb</link>
 <pubDate>Wed, 05 Jun 2019 00:00:00 +0800</pubDate>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/hHe5MAtvJUOb</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/hHe5MAtvJUOb</guid>
 <category>历史</category>
 <description>从虞夏到民国，按时代排列历代政权、农民起义与边疆政权，附更迭链与朝代歌。</description>
 
@@ -420,10 +420,10 @@
 </item>
 <item>
 <title>文明的广播</title>
-<link>https://doonly1.github.io/MOcBbYdBiCWE</link>
+<link>https://pages.photonsea.cn/MOcBbYdBiCWE</link>
 <pubDate>Sun, 09 Dec 2018 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/MOcBbYdBiCWE</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/MOcBbYdBiCWE</guid>
 <category>生态</category>
 <category>群体</category>
 <description>把一颗大脑的全部信息编码成电磁波向宇宙广播，十万年可布满银河，只等一个能读懂它的受体。</description>
@@ -433,10 +433,10 @@
 </item>
 <item>
 <title>脑吸收</title>
-<link>https://doonly1.github.io/thZEweOJtzjM</link>
+<link>https://pages.photonsea.cn/thZEweOJtzjM</link>
 <pubDate>Thu, 15 Nov 2018 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/thZEweOJtzjM</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/thZEweOJtzjM</guid>
 <category>个体</category>
 <category>生态</category>
 <description>仿古短文：非所见者不入脑也，非入脑者不出口也。</description>
@@ -446,10 +446,10 @@
 </item>
 <item>
 <title>我何曾存在</title>
-<link>https://doonly1.github.io/WSxzHnHSgVsR</link>
+<link>https://pages.photonsea.cn/WSxzHnHSgVsR</link>
 <pubDate>Tue, 08 Aug 2017 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/WSxzHnHSgVsR</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/WSxzHnHSgVsR</guid>
 <category>个体</category>
 <category>生态</category>
 <description>思维是内外环境推出的结果，非个体意志可控。如此「我」从未做过真正的决定，也没���自己的意志。</description>
@@ -459,10 +459,10 @@
 </item>
 <item>
 <title>环境起源</title>
-<link>https://doonly1.github.io/dHZKr7RFbyFP</link>
+<link>https://pages.photonsea.cn/dHZKr7RFbyFP</link>
 <pubDate>Fri, 27 May 2016 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/dHZKr7RFbyFP</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/dHZKr7RFbyFP</guid>
 <category>生态</category>
 <category>系统</category>
 <description>万物都是环境选择淘汰后的留存物，本身又是环境的一部分——由此可解释一切可见可言物的起源。</description>
@@ -472,10 +472,10 @@
 </item>
 <item>
 <title>我这个生命不特殊</title>
-<link>https://doonly1.github.io/6GPxWZtG4o0y</link>
+<link>https://pages.photonsea.cn/6GPxWZtG4o0y</link>
 <pubDate>Fri, 13 May 2016 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/6GPxWZtG4o0y</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/6GPxWZtG4o0y</guid>
 <category>个体</category>
 <category>生态</category>
 <description>我和时空角落里的一粒尘埃，对宇宙的意义是一样的——唯一不同的是，我竟带着生命和意识。</description>
@@ -485,10 +485,10 @@
 </item>
 <item>
 <title>物与我</title>
-<link>https://doonly1.github.io/GJf3ys7xEQzx</link>
+<link>https://pages.photonsea.cn/GJf3ys7xEQzx</link>
 <pubDate>Tue, 15 Dec 2015 00:00:00 +0800</pubDate>
 <dc:creator>doonly1</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/GJf3ys7xEQzx</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/GJf3ys7xEQzx</guid>
 <category>个体</category>
 <category>生态</category>
 <description>四言短章，追问物之为何、我之为何、乐之为何。</description>
@@ -498,9 +498,9 @@
 </item>
 <item>
 <title>数学公式渲染测试页面</title>
-<link>https://doonly1.github.io/dhw46X2RnnDI</link>
+<link>https://pages.photonsea.cn/dhw46X2RnnDI</link>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/dhw46X2RnnDI</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/dhw46X2RnnDI</guid>
 <category>test</category>
 <description>有阻尼·单自由度系统的自由振动 | 小阻尼情况下 大阻尼和临界阻尼两种状态下，运动已无振动的性质；小阻尼情况下，系统振动不再是等幅的简谐振动，而是一种振幅按指数规律衰减的振动。其振动频率也是与初始振动无关，由系统的阻尼、刚度和质量确定，振动…</description>
 
@@ -509,9 +509,9 @@
 </item>
 <item>
 <title>awesome-trilium</title>
-<link>https://doonly1.github.io/6bxXNCsDtGHn</link>
+<link>https://pages.photonsea.cn/6bxXNCsDtGHn</link>
 <dc:creator>群星</dc:creator>
-<guid isPermaLink="true">https://doonly1.github.io/6bxXNCsDtGHn</guid>
+<guid isPermaLink="true">https://pages.photonsea.cn/6bxXNCsDtGHn</guid>
 <category>trilium</category>
 <description>😎 awesome-trilium English | 简体中文 中文文档可能落后于英文文档，如果有问题请先查看英文文档。中文文档通过GPT翻译，可能会有不准确的地方，有条件的还请阅读英文版文档。 这是一个精选的 Trilium Note…</description>
 
