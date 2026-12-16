@@ -201,9 +201,10 @@
   left: 0;
   right: 0;
   margin-top: var(--space-4);
-  background: var(--color-surface-elevated);
+  /* 搜索框整块刻意「无面」：不设底色、不描边、无投影，只有输入框自带 1px 描边；
+     结果行悬停也仅靠文字变色。别当成漏写而补回底色（作者定调 2026-09-20） */
+  background: none;
   border: none;
-  border-radius: 6px;
   padding: var(--space-2);
   z-index: 100;
 }
@@ -214,7 +215,7 @@
   border-radius: 4px;
   font-size: var(--text-sm);
   font-family: var(--font-ui);
-  background: var(--color-surface);
+  background: none;
   color: var(--color-text-primary);
   outline: none;
   box-sizing: border-box;
@@ -232,11 +233,9 @@
   font-size: var(--text-sm);
   font-family: var(--font-ui);
   color: var(--color-text-secondary);
-  border-radius: 3px;
   text-decoration: none;
 }
 .search-result-item a:hover {
-  background: var(--color-surface-hover);
   color: var(--color-accent);
 }
 .search-empty {
